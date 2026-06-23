@@ -32,7 +32,7 @@ const reviews = [
     texto: "Uso los retablos como fondo para mis sesiones y son perfectos. Muy buena calidad.",
     estrellas: 5,
     fecha: "27/03/2026",
-    foto: "imagenes/persona2.jpg"
+    foto: "Imagenes/persona2.jpg"
   },
   {
     nombre: "Camila Rojas",
@@ -40,7 +40,7 @@ const reviews = [
     texto: "Me ayudaron con la decoración de mi negocio y todo quedó increíble.",
     estrellas: 5,
     fecha: "27/03/2026",
-    foto: "imagenes/persona1.jpg"
+    foto: "Imagenes/persona1.jpg"
   },
   {
     nombre: "Laura Gómez",
@@ -48,7 +48,7 @@ const reviews = [
     texto: "Excelente calidad, acabados muy profesionales y atención muy rápida.",
     estrellas: 4,
     fecha: "26/03/2026",
-    foto: "imagenes/persona4.jpg"
+    foto: "Imagenes/persona4.jpg"
   },
   {
     nombre: "Carlos Ruiz",
@@ -56,7 +56,7 @@ const reviews = [
     texto: "Perfecto para proyectos de interiores, muy buen detalle artístico.",
     estrellas: 5,
     fecha: "25/03/2026",
-    foto: "imagenes/persona3.jpg"
+    foto: "Imagenes/persona3.jpg"
   },
   {
     nombre: "Sofía Méndez",
@@ -64,7 +64,7 @@ const reviews = [
     texto: "Los retablos transforman completamente los espacios, son hermosos.",
     estrellas: 5,
     fecha: "24/03/2026",
-    foto: "imagenes/persona5.jpg"
+    foto: "Imagenes/persona5.jpg"
   },
   {
     nombre: "Diego López",
@@ -72,7 +72,7 @@ const reviews = [
     texto: "Calidad excelente y acabados únicos, totalmente recomendados.",
     estrellas: 4,
     fecha: "23/03/2026",
-    foto: "imagenes/persona6.jpg"
+    foto: "Imagenes/persona6.jpg"
   }
 ];
 function mezclar(arr){
